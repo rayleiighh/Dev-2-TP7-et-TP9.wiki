@@ -1,7 +1,7 @@
 # TP7 - Fractions
 
 ## Objectif
-Ce projet implémente une classe `Fraction` pour effectuer des opérations mathématiques exactes sur des fractions, conformément aux consignes fournies.
+Implémentation d'une classe `Fraction` pour effectuer des opérations sur des fractions, conformément aux consignes que vous nous avez donné.
 
 ### Contenu
 1. [`specs_fraction.py`](https://github.com/rayleiighh/Dev-2-TP7-et-TP9/blob/main/specs_fraction.py) : La classe `Fraction` avec ses spécifications détaillées.
