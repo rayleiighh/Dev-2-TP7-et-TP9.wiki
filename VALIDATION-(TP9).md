@@ -4,7 +4,7 @@
 Implémentation d'une classe `Fraction` et analyses des données finales (coverage et excel).
 
 ### Contenu
-1. 
-2. [`implemented_fraction.py`](https://github.com/rayleiighh/Dev-2-TP7-et-TP9/blob/main/implemented_fraction.py) : Une implémentation de la classe spécifiée.
-3. [`tests_fraction.py`](https://github.com/rayleiighh/Dev-2-TP7-et-TP9/blob/main/tests_fraction.py) : Un script de test démontrant l'utilisation de `Fraction`.
-4. [`changelog.txt`](https://github.com/rayleiighh/Dev-2-TP7-et-TP9/blob/main/changelog.txt) : Historique des modifications en cas de révision.
+1. [`validation_resultats.xlsx`](https://github.com/rayleiighh/Dev-2-TP7-et-TP9/blob/main/validation_resultats.xlsx) : Le tableau excel de la classe.
+2. [`implemented_fraction.py`](https://github.com/rayleiighh/Dev-2-TP7-et-TP9/blob/main/implemented_fraction.py) : Classe de tests implémentant les valeurs du tableau excel.
+3. [`tests_unitaires.py`](https://github.com/rayleiighh/Dev-2-TP7-et-TP9/blob/main/tests_unitaires.py) : Un script de test unitaires propre à l'utilisation de `Fraction`.
+4. 
