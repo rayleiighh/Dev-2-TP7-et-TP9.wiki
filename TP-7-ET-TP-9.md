@@ -1,4 +1,4 @@
-# TP7 - Fractions
+# TP7 TP9 - Fractions
 
 ## Objectif
 Implémentation d'une classe `Fraction` pour effectuer des opérations sur des fractions, conformément aux consignes que vous nous avez donné.
